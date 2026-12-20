@@ -1,0 +1,10 @@
+{"title":"UTF-8: the napkin hack that won the web — a UTF-8 reel","voice":"af_bella","speed":1.05,
+"wipes":["#17160f","#667aff","#ffc747","#ff4d2b","#17160f"],
+"scenes":[
+["Every letter you type is secretly a number.","English fit in just seven bits.","Then the whole world wanted to type."],
+["Every region invented its own code page.","Same bytes, different letters.","Open the file on another machine, and you get garbage."],
+["Unicode fixed it: one number for every character.","But the first encodings used two bytes for everything.","English text doubled in size.","And C strings broke, because letters now contained zero bytes."],
+["September, nineteen ninety two. A diner in New Jersey.","Ken Thompson and Rob Pike sketch a plan on a placemat.","The letter A stays one byte. Old files just work.","Everything else takes two, three, or four bytes.","The leading bits say how many bytes follow.","Lost in the middle? Resync from any byte."],
+["There's a catch.","Characters now have different widths.","So you can't jump to the Nth character with arithmetic.","You have to walk the bytes."],
+["Today, the vast majority of web pages use it.","The winning standard didn't replace the old one.","It contained it.","Backwards compatible, by design."]
+]}

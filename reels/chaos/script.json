@@ -1,0 +1,11 @@
+{"title":"Break it on purpose — a Chaos Monkey reel","voice":"am_adam","speed":1.05,
+"wipes":["#17160f","#667aff","#ffc747","#ff4d2b","#66c294","#17160f"],
+"scenes":[
+["Netflix wanted servers that never fail.","So it started breaking them. On purpose."],
+["In two thousand eight, Netflix had a terrible week.","A database got corrupted in its own data center.","For days, DVDs could not be shipped.","So Netflix began moving to the cloud."],
+["The obvious fix? Build servers that never fail.","Buy better hardware. Test everything in staging.","But in the cloud, machines come and go.","Something is always about to break."],
+["So Netflix flipped it.","Servers will fail. Assume it.","Around twenty ten, engineers built Chaos Monkey.","It randomly kills live servers, in production.","Now every service must survive losing one."],
+["Yes, it is scary.","You need fallbacks, and good monitoring first.","And it runs only in business hours.","So engineers are at their desks to respond."],
+["Netflix grew the idea into a Simian Army.","Today it is called chaos engineering.","Many companies now run failure experiments on purpose."],
+["Failure will happen anyway.","Better to choose the moment yourself.","Break it on purpose."]
+]}

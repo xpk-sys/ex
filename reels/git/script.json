@@ -1,0 +1,10 @@
+{"title":"Everything is a snapshot — a Git reel","voice":"am_michael","speed":1.05,
+"wipes":["#17160f","#667aff","#ffc747","#ff4d2b","#17160f"],
+"scenes":[
+["In April two thousand five, the Linux kernel lost its version control tool.","Linus Torvalds needed a new one, fast.","So he wrote Git himself."],
+["The obvious design is to store changes.","CVS and Subversion keep a list of edits for each file.","To see version ten, replay nine edits first.","Slow to read, and painful to branch."],
+["Git flipped it. It stores snapshots.","Every file becomes a blob, named by its hash.","Same content, same hash, stored just once.","A tree lists the names. A commit points at a tree."],
+["And a branch? Just a tiny pointer.","A name, and about forty characters.","Making one costs almost nothing."],
+["The catch is that Git hashes everything.","Change one byte, and the whole hash changes.","But cheap branches changed how people work. One branch per idea."],
+["Today, nearly every developer uses Git.","Whole platforms were built on top of it.","The lesson is simple.","Don't track the changes. Keep the picture.","Everything is a snapshot."]
+]}

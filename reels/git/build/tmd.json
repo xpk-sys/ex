@@ -1,0 +1,859 @@
+{
+ "tm": [
+  {
+   "i": 0,
+   "sc": 0,
+   "s": 0.4,
+   "e": 5.274,
+   "text": "In April two thousand five, the Linux kernel lost its version control tool.",
+   "words": [
+    {
+     "w": "in",
+     "t": 0.4
+    },
+    {
+     "w": "april",
+     "t": 0.54
+    },
+    {
+     "w": "two",
+     "t": 0.89
+    },
+    {
+     "w": "thousand",
+     "t": 1.11
+    },
+    {
+     "w": "five",
+     "t": 1.67
+    },
+    {
+     "w": "the",
+     "t": 2.17
+    },
+    {
+     "w": "linux",
+     "t": 2.38
+    },
+    {
+     "w": "kernel",
+     "t": 2.73
+    },
+    {
+     "w": "lost",
+     "t": 3.15
+    },
+    {
+     "w": "its",
+     "t": 3.44
+    },
+    {
+     "w": "version",
+     "t": 3.65
+    },
+    {
+     "w": "control",
+     "t": 4.14
+    },
+    {
+     "w": "tool",
+     "t": 4.64
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "sc": 0,
+   "s": 5.594,
+   "e": 7.757,
+   "text": "Linus Torvalds needed a new one, fast.",
+   "words": [
+    {
+     "w": "linus",
+     "t": 5.59
+    },
+    {
+     "w": "torvalds",
+     "t": 5.87
+    },
+    {
+     "w": "needed",
+     "t": 6.32
+    },
+    {
+     "w": "a",
+     "t": 6.65
+    },
+    {
+     "w": "new",
+     "t": 6.76
+    },
+    {
+     "w": "one",
+     "t": 6.93
+    },
+    {
+     "w": "fast",
+     "t": 7.26
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "sc": 0,
+   "s": 8.077,
+   "e": 9.5,
+   "text": "So he wrote Git himself.",
+   "words": [
+    {
+     "w": "so",
+     "t": 8.08
+    },
+    {
+     "w": "he",
+     "t": 8.2
+    },
+    {
+     "w": "wrote",
+     "t": 8.31
+    },
+    {
+     "w": "git",
+     "t": 8.61
+    },
+    {
+     "w": "himself",
+     "t": 8.79
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "sc": 1,
+   "s": 10.45,
+   "e": 13.055,
+   "text": "The obvious design is to store changes.",
+   "words": [
+    {
+     "w": "the",
+     "t": 10.45
+    },
+    {
+     "w": "obvious",
+     "t": 10.66
+    },
+    {
+     "w": "design",
+     "t": 11.15
+    },
+    {
+     "w": "is",
+     "t": 11.58
+    },
+    {
+     "w": "to",
+     "t": 11.72
+    },
+    {
+     "w": "store",
+     "t": 11.86
+    },
+    {
+     "w": "changes",
+     "t": 12.21
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "sc": 1,
+   "s": 13.375,
+   "e": 17.389,
+   "text": "CVS and Subversion keep a list of edits for each file.",
+   "words": [
+    {
+     "w": "cvs",
+     "t": 13.37
+    },
+    {
+     "w": "and",
+     "t": 13.62
+    },
+    {
+     "w": "subversion",
+     "t": 13.87
+    },
+    {
+     "w": "keep",
+     "t": 14.69
+    },
+    {
+     "w": "a",
+     "t": 15.01
+    },
+    {
+     "w": "list",
+     "t": 15.18
+    },
+    {
+     "w": "of",
+     "t": 15.5
+    },
+    {
+     "w": "edits",
+     "t": 15.67
+    },
+    {
+     "w": "for",
+     "t": 16.08
+    },
+    {
+     "w": "each",
+     "t": 16.32
+    },
+    {
+     "w": "file",
+     "t": 16.65
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "sc": 1,
+   "s": 17.709,
+   "e": 20.658,
+   "text": "To see version ten, replay nine edits first.",
+   "words": [
+    {
+     "w": "to",
+     "t": 17.71
+    },
+    {
+     "w": "see",
+     "t": 17.85
+    },
+    {
+     "w": "version",
+     "t": 18.05
+    },
+    {
+     "w": "ten",
+     "t": 18.53
+    },
+    {
+     "w": "replay",
+     "t": 18.94
+    },
+    {
+     "w": "nine",
+     "t": 19.36
+    },
+    {
+     "w": "edits",
+     "t": 19.63
+    },
+    {
+     "w": "first",
+     "t": 19.97
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "sc": 1,
+   "s": 20.978,
+   "e": 23.203,
+   "text": "Slow to read, and painful to branch.",
+   "words": [
+    {
+     "w": "slow",
+     "t": 20.98
+    },
+    {
+     "w": "to",
+     "t": 21.23
+    },
+    {
+     "w": "read",
+     "t": 21.35
+    },
+    {
+     "w": "and",
+     "t": 21.78
+    },
+    {
+     "w": "painful",
+     "t": 21.97
+    },
+    {
+     "w": "to",
+     "t": 22.4
+    },
+    {
+     "w": "branch",
+     "t": 22.52
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "sc": 2,
+   "s": 24.153,
+   "e": 26.362,
+   "text": "Git flipped it. It stores snapshots.",
+   "words": [
+    {
+     "w": "git",
+     "t": 24.15
+    },
+    {
+     "w": "flipped",
+     "t": 24.32
+    },
+    {
+     "w": "it",
+     "t": 24.72
+    },
+    {
+     "w": "it",
+     "t": 25.12
+    },
+    {
+     "w": "stores",
+     "t": 25.23
+    },
+    {
+     "w": "snapshots",
+     "t": 25.57
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "sc": 2,
+   "s": 26.682,
+   "e": 29.726,
+   "text": "Every file becomes a blob, named by its hash.",
+   "words": [
+    {
+     "w": "every",
+     "t": 26.68
+    },
+    {
+     "w": "file",
+     "t": 27.03
+    },
+    {
+     "w": "becomes",
+     "t": 27.3
+    },
+    {
+     "w": "a",
+     "t": 27.79
+    },
+    {
+     "w": "blob",
+     "t": 27.93
+    },
+    {
+     "w": "named",
+     "t": 28.41
+    },
+    {
+     "w": "by",
+     "t": 28.76
+    },
+    {
+     "w": "its",
+     "t": 28.9
+    },
+    {
+     "w": "hash",
+     "t": 29.1
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "sc": 2,
+   "s": 30.046,
+   "e": 33.008,
+   "text": "Same content, same hash, stored just once.",
+   "words": [
+    {
+     "w": "same",
+     "t": 30.05
+    },
+    {
+     "w": "content",
+     "t": 30.32
+    },
+    {
+     "w": "same",
+     "t": 30.99
+    },
+    {
+     "w": "hash",
+     "t": 31.26
+    },
+    {
+     "w": "stored",
+     "t": 31.73
+    },
+    {
+     "w": "just",
+     "t": 32.13
+    },
+    {
+     "w": "once",
+     "t": 32.4
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "sc": 2,
+   "s": 33.328,
+   "e": 36.44,
+   "text": "A tree lists the names. A commit points at a tree.",
+   "words": [
+    {
+     "w": "a",
+     "t": 33.33
+    },
+    {
+     "w": "tree",
+     "t": 33.45
+    },
+    {
+     "w": "lists",
+     "t": 33.69
+    },
+    {
+     "w": "the",
+     "t": 34.0
+    },
+    {
+     "w": "names",
+     "t": 34.18
+    },
+    {
+     "w": "a",
+     "t": 34.79
+    },
+    {
+     "w": "commit",
+     "t": 34.91
+    },
+    {
+     "w": "points",
+     "t": 35.28
+    },
+    {
+     "w": "at",
+     "t": 35.65
+    },
+    {
+     "w": "a",
+     "t": 35.77
+    },
+    {
+     "w": "tree",
+     "t": 35.89
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "sc": 3,
+   "s": 37.39,
+   "e": 39.479,
+   "text": "And a branch? Just a tiny pointer.",
+   "words": [
+    {
+     "w": "and",
+     "t": 37.39
+    },
+    {
+     "w": "a",
+     "t": 37.58
+    },
+    {
+     "w": "branch",
+     "t": 37.71
+    },
+    {
+     "w": "just",
+     "t": 38.09
+    },
+    {
+     "w": "a",
+     "t": 38.34
+    },
+    {
+     "w": "tiny",
+     "t": 38.47
+    },
+    {
+     "w": "pointer",
+     "t": 38.72
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "sc": 3,
+   "s": 39.799,
+   "e": 41.791,
+   "text": "A name, and about forty characters.",
+   "words": [
+    {
+     "w": "a",
+     "t": 39.8
+    },
+    {
+     "w": "name",
+     "t": 39.91
+    },
+    {
+     "w": "and",
+     "t": 40.28
+    },
+    {
+     "w": "about",
+     "t": 40.45
+    },
+    {
+     "w": "forty",
+     "t": 40.71
+    },
+    {
+     "w": "characters",
+     "t": 40.98
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "sc": 3,
+   "s": 42.111,
+   "e": 44.02,
+   "text": "Making one costs almost nothing.",
+   "words": [
+    {
+     "w": "making",
+     "t": 42.11
+    },
+    {
+     "w": "one",
+     "t": 42.47
+    },
+    {
+     "w": "costs",
+     "t": 42.65
+    },
+    {
+     "w": "almost",
+     "t": 42.95
+    },
+    {
+     "w": "nothing",
+     "t": 43.3
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "sc": 4,
+   "s": 44.97,
+   "e": 47.17,
+   "text": "The catch is that Git hashes everything.",
+   "words": [
+    {
+     "w": "the",
+     "t": 44.97
+    },
+    {
+     "w": "catch",
+     "t": 45.14
+    },
+    {
+     "w": "is",
+     "t": 45.43
+    },
+    {
+     "w": "that",
+     "t": 45.55
+    },
+    {
+     "w": "git",
+     "t": 45.78
+    },
+    {
+     "w": "hashes",
+     "t": 45.95
+    },
+    {
+     "w": "everything",
+     "t": 46.3
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "sc": 4,
+   "s": 47.49,
+   "e": 50.171,
+   "text": "Change one byte, and the whole hash changes.",
+   "words": [
+    {
+     "w": "change",
+     "t": 47.49
+    },
+    {
+     "w": "one",
+     "t": 47.86
+    },
+    {
+     "w": "byte",
+     "t": 48.05
+    },
+    {
+     "w": "and",
+     "t": 48.49
+    },
+    {
+     "w": "the",
+     "t": 48.67
+    },
+    {
+     "w": "whole",
+     "t": 48.86
+    },
+    {
+     "w": "hash",
+     "t": 49.17
+    },
+    {
+     "w": "changes",
+     "t": 49.42
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "sc": 4,
+   "s": 50.491,
+   "e": 54.752,
+   "text": "But cheap branches changed how people work. One branch per idea.",
+   "words": [
+    {
+     "w": "but",
+     "t": 50.49
+    },
+    {
+     "w": "cheap",
+     "t": 50.7
+    },
+    {
+     "w": "branches",
+     "t": 51.04
+    },
+    {
+     "w": "changed",
+     "t": 51.59
+    },
+    {
+     "w": "how",
+     "t": 52.07
+    },
+    {
+     "w": "people",
+     "t": 52.28
+    },
+    {
+     "w": "work",
+     "t": 52.69
+    },
+    {
+     "w": "one",
+     "t": 53.31
+    },
+    {
+     "w": "branch",
+     "t": 53.52
+    },
+    {
+     "w": "per",
+     "t": 53.93
+    },
+    {
+     "w": "idea",
+     "t": 54.13
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "sc": 5,
+   "s": 55.702,
+   "e": 58.245,
+   "text": "Today, nearly every developer uses Git.",
+   "words": [
+    {
+     "w": "today",
+     "t": 55.7
+    },
+    {
+     "w": "nearly",
+     "t": 56.21
+    },
+    {
+     "w": "every",
+     "t": 56.59
+    },
+    {
+     "w": "developer",
+     "t": 56.91
+    },
+    {
+     "w": "uses",
+     "t": 57.48
+    },
+    {
+     "w": "git",
+     "t": 57.74
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "sc": 5,
+   "s": 58.565,
+   "e": 60.72,
+   "text": "Whole platforms were built on top of it.",
+   "words": [
+    {
+     "w": "whole",
+     "t": 58.56
+    },
+    {
+     "w": "platforms",
+     "t": 58.86
+    },
+    {
+     "w": "were",
+     "t": 59.38
+    },
+    {
+     "w": "built",
+     "t": 59.61
+    },
+    {
+     "w": "on",
+     "t": 59.9
+    },
+    {
+     "w": "top",
+     "t": 60.02
+    },
+    {
+     "w": "of",
+     "t": 60.2
+    },
+    {
+     "w": "it",
+     "t": 60.31
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "sc": 5,
+   "s": 61.04,
+   "e": 62.314,
+   "text": "The lesson is simple.",
+   "words": [
+    {
+     "w": "the",
+     "t": 61.04
+    },
+    {
+     "w": "lesson",
+     "t": 61.21
+    },
+    {
+     "w": "is",
+     "t": 61.56
+    },
+    {
+     "w": "simple",
+     "t": 61.68
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "sc": 5,
+   "s": 62.634,
+   "e": 65.035,
+   "text": "Don't track the changes. Keep the picture.",
+   "words": [
+    {
+     "w": "don't",
+     "t": 62.63
+    },
+    {
+     "w": "track",
+     "t": 62.91
+    },
+    {
+     "w": "the",
+     "t": 63.18
+    },
+    {
+     "w": "changes",
+     "t": 63.34
+    },
+    {
+     "w": "keep",
+     "t": 64.0
+    },
+    {
+     "w": "the",
+     "t": 64.22
+    },
+    {
+     "w": "picture",
+     "t": 64.38
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "sc": 5,
+   "s": 65.355,
+   "e": 66.804,
+   "text": "Everything is a snapshot.",
+   "words": [
+    {
+     "w": "everything",
+     "t": 65.35
+    },
+    {
+     "w": "is",
+     "t": 65.89
+    },
+    {
+     "w": "a",
+     "t": 66.0
+    },
+    {
+     "w": "snapshot",
+     "t": 66.11
+    }
+   ]
+  }
+ ],
+ "dur": 68.4
+}

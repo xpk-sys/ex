@@ -1,0 +1,49 @@
+{
+ "title": "Nobody owns the whole book \u2014 a DNS reel",
+ "voice": "af_nicole",
+ "speed": 1.12,
+ "wipes": [
+  "#17160f",
+  "#667aff",
+  "#ffc747",
+  "#ff4d2b",
+  "#17160f"
+ ],
+ "scenes": [
+  [
+   "Every website you visit starts with a lookup.",
+   "Once, every name lived in one single file.",
+   "And that file was copied to every machine."
+  ],
+  [
+   "On the early ARPANET, names lived in one file: hosts dot text.",
+   "One master copy sat at SRI, and everyone downloaded it.",
+   "Then the network grew, and the updates never stopped."
+  ],
+  [
+   "Every new machine meant a new line.",
+   "Names collided, and copies went stale.",
+   "One file could not carry the whole network."
+  ],
+  [
+   "In nineteen eighty-three, Paul Mockapetris designed DNS.",
+   "He made names a tree, starting from the root.",
+   "Ask the root, then dot com, then example dot com.",
+   "Each level hands off the next, so nobody holds the whole book."
+  ],
+  [
+   "Answers get cached, with a timer called the TTL.",
+   "So most lookups never travel far.",
+   "The catch: change a record, and old answers linger.",
+   "The root is shared: thirteen identities, each served by many machines."
+  ],
+  [
+   "Today, every single click starts with a lookup.",
+   "The lesson is simple.",
+   "Share the book, don't hoard it.",
+   "Nobody owns the whole book."
+  ]
+ ],
+ "gap_scene": 0.7,
+ "gap_sentence": 0.25
+}

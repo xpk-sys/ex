@@ -1,0 +1,10 @@
+{"title":"Definitely no. Maybe yes. — a Bloom filter reel","voice":"af_heart","speed":1.05,
+"wipes":["#667aff","#ffc747","#ff4d2b","#66c294","#17160f"],
+"scenes":[
+["Is this username already taken?","Millions of names. One instant answer.","And no list of names to store."],
+["In nineteen seventy, Burton Bloom had a memory problem.","Checking a huge set meant a slow trip to disk.","The obvious fix: keep every item in a big hash set.","But a billion items will not fit in memory."],
+["So Bloom kept no items at all.","Just a row of bits, all zero.","To add a word, run it through a few hash functions.","Each one picks a bit. Switch those bits on."],
+["To ask, hash the word again.","If any bit is off, the answer is no. Always.","If every bit is on, the answer is maybe.","Other words may have lit those same bits."],
+["Make the array bigger, and false alarms get rarer.","But you can never take a word back out.","And it never says no to something you added."],
+["Databases like Cassandra and HBase use filters to skip slow disk reads.","Browsers have used the idea to screen risky links.","A cheap no saves an expensive lookup.","Definitely no. Maybe yes."]
+]}
