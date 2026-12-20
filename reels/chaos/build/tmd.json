@@ -1,0 +1,894 @@
+{
+ "tm": [
+  {
+   "i": 0,
+   "sc": 0,
+   "s": 0.4,
+   "e": 2.554,
+   "text": "Netflix wanted servers that never fail.",
+   "words": [
+    {
+     "w": "netflix",
+     "t": 0.4
+    },
+    {
+     "w": "wanted",
+     "t": 0.8
+    },
+    {
+     "w": "servers",
+     "t": 1.14
+    },
+    {
+     "w": "that",
+     "t": 1.53
+    },
+    {
+     "w": "never",
+     "t": 1.76
+    },
+    {
+     "w": "fail",
+     "t": 2.04
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "sc": 0,
+   "s": 2.873,
+   "e": 5.039,
+   "text": "So it started breaking them. On purpose.",
+   "words": [
+    {
+     "w": "so",
+     "t": 2.87
+    },
+    {
+     "w": "it",
+     "t": 2.98
+    },
+    {
+     "w": "started",
+     "t": 3.08
+    },
+    {
+     "w": "breaking",
+     "t": 3.44
+    },
+    {
+     "w": "them",
+     "t": 3.85
+    },
+    {
+     "w": "on",
+     "t": 4.32
+    },
+    {
+     "w": "purpose",
+     "t": 4.42
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "sc": 1,
+   "s": 5.989,
+   "e": 8.724,
+   "text": "In two thousand eight, Netflix had a terrible week.",
+   "words": [
+    {
+     "w": "in",
+     "t": 5.99
+    },
+    {
+     "w": "two",
+     "t": 6.1
+    },
+    {
+     "w": "thousand",
+     "t": 6.26
+    },
+    {
+     "w": "eight",
+     "t": 6.7
+    },
+    {
+     "w": "netflix",
+     "t": 7.14
+    },
+    {
+     "w": "had",
+     "t": 7.52
+    },
+    {
+     "w": "a",
+     "t": 7.68
+    },
+    {
+     "w": "terrible",
+     "t": 7.79
+    },
+    {
+     "w": "week",
+     "t": 8.23
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "sc": 1,
+   "s": 9.044,
+   "e": 11.764,
+   "text": "A database got corrupted in its own data center.",
+   "words": [
+    {
+     "w": "a",
+     "t": 9.04
+    },
+    {
+     "w": "database",
+     "t": 9.16
+    },
+    {
+     "w": "got",
+     "t": 9.65
+    },
+    {
+     "w": "corrupted",
+     "t": 9.83
+    },
+    {
+     "w": "in",
+     "t": 10.37
+    },
+    {
+     "w": "its",
+     "t": 10.49
+    },
+    {
+     "w": "own",
+     "t": 10.68
+    },
+    {
+     "w": "data",
+     "t": 10.86
+    },
+    {
+     "w": "center",
+     "t": 11.1
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "sc": 1,
+   "s": 12.084,
+   "e": 14.061,
+   "text": "For days, DVDs could not be shipped.",
+   "words": [
+    {
+     "w": "for",
+     "t": 12.08
+    },
+    {
+     "w": "days",
+     "t": 12.25
+    },
+    {
+     "w": "dvds",
+     "t": 12.63
+    },
+    {
+     "w": "could",
+     "t": 12.85
+    },
+    {
+     "w": "not",
+     "t": 13.13
+    },
+    {
+     "w": "be",
+     "t": 13.29
+    },
+    {
+     "w": "shipped",
+     "t": 13.4
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "sc": 1,
+   "s": 14.381,
+   "e": 16.453,
+   "text": "So Netflix began moving to the cloud.",
+   "words": [
+    {
+     "w": "so",
+     "t": 14.38
+    },
+    {
+     "w": "netflix",
+     "t": 14.5
+    },
+    {
+     "w": "began",
+     "t": 14.91
+    },
+    {
+     "w": "moving",
+     "t": 15.21
+    },
+    {
+     "w": "to",
+     "t": 15.56
+    },
+    {
+     "w": "the",
+     "t": 15.68
+    },
+    {
+     "w": "cloud",
+     "t": 15.86
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "sc": 2,
+   "s": 17.403,
+   "e": 20.209,
+   "text": "The obvious fix? Build servers that never fail.",
+   "words": [
+    {
+     "w": "the",
+     "t": 17.4
+    },
+    {
+     "w": "obvious",
+     "t": 17.6
+    },
+    {
+     "w": "fix",
+     "t": 18.06
+    },
+    {
+     "w": "build",
+     "t": 18.25
+    },
+    {
+     "w": "servers",
+     "t": 18.58
+    },
+    {
+     "w": "that",
+     "t": 19.03
+    },
+    {
+     "w": "never",
+     "t": 19.3
+    },
+    {
+     "w": "fail",
+     "t": 19.62
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "sc": 2,
+   "s": 20.529,
+   "e": 23.197,
+   "text": "Buy better hardware. Test everything in staging.",
+   "words": [
+    {
+     "w": "buy",
+     "t": 20.53
+    },
+    {
+     "w": "better",
+     "t": 20.69
+    },
+    {
+     "w": "hardware",
+     "t": 21.01
+    },
+    {
+     "w": "test",
+     "t": 21.7
+    },
+    {
+     "w": "everything",
+     "t": 21.92
+    },
+    {
+     "w": "in",
+     "t": 22.45
+    },
+    {
+     "w": "staging",
+     "t": 22.56
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "sc": 2,
+   "s": 23.517,
+   "e": 25.422,
+   "text": "But in the cloud, machines come and go.",
+   "words": [
+    {
+     "w": "but",
+     "t": 23.52
+    },
+    {
+     "w": "in",
+     "t": 23.67
+    },
+    {
+     "w": "the",
+     "t": 23.77
+    },
+    {
+     "w": "cloud",
+     "t": 23.92
+    },
+    {
+     "w": "machines",
+     "t": 24.32
+    },
+    {
+     "w": "come",
+     "t": 24.72
+    },
+    {
+     "w": "and",
+     "t": 24.92
+    },
+    {
+     "w": "go",
+     "t": 25.07
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "sc": 2,
+   "s": 25.742,
+   "e": 27.505,
+   "text": "Something is always about to break.",
+   "words": [
+    {
+     "w": "something",
+     "t": 25.74
+    },
+    {
+     "w": "is",
+     "t": 26.21
+    },
+    {
+     "w": "always",
+     "t": 26.31
+    },
+    {
+     "w": "about",
+     "t": 26.62
+    },
+    {
+     "w": "to",
+     "t": 26.88
+    },
+    {
+     "w": "break",
+     "t": 26.99
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "sc": 3,
+   "s": 28.455,
+   "e": 29.701,
+   "text": "So Netflix flipped it.",
+   "words": [
+    {
+     "w": "so",
+     "t": 28.46
+    },
+    {
+     "w": "netflix",
+     "t": 28.56
+    },
+    {
+     "w": "flipped",
+     "t": 28.94
+    },
+    {
+     "w": "it",
+     "t": 29.32
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "sc": 3,
+   "s": 30.021,
+   "e": 31.648,
+   "text": "Servers will fail. Assume it.",
+   "words": [
+    {
+     "w": "servers",
+     "t": 30.02
+    },
+    {
+     "w": "will",
+     "t": 30.37
+    },
+    {
+     "w": "fail",
+     "t": 30.56
+    },
+    {
+     "w": "assume",
+     "t": 31.01
+    },
+    {
+     "w": "it",
+     "t": 31.3
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "sc": 3,
+   "s": 31.968,
+   "e": 34.921,
+   "text": "Around twenty ten, engineers built Chaos Monkey.",
+   "words": [
+    {
+     "w": "around",
+     "t": 31.97
+    },
+    {
+     "w": "twenty",
+     "t": 32.34
+    },
+    {
+     "w": "ten",
+     "t": 32.71
+    },
+    {
+     "w": "engineers",
+     "t": 33.08
+    },
+    {
+     "w": "built",
+     "t": 33.63
+    },
+    {
+     "w": "chaos",
+     "t": 33.94
+    },
+    {
+     "w": "monkey",
+     "t": 34.24
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "sc": 3,
+   "s": 35.241,
+   "e": 37.751,
+   "text": "It randomly kills live servers, in production.",
+   "words": [
+    {
+     "w": "it",
+     "t": 35.24
+    },
+    {
+     "w": "randomly",
+     "t": 35.35
+    },
+    {
+     "w": "kills",
+     "t": 35.79
+    },
+    {
+     "w": "live",
+     "t": 36.06
+    },
+    {
+     "w": "servers",
+     "t": 36.28
+    },
+    {
+     "w": "in",
+     "t": 36.82
+    },
+    {
+     "w": "production",
+     "t": 36.93
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "sc": 3,
+   "s": 38.071,
+   "e": 40.431,
+   "text": "Now every service must survive losing one.",
+   "words": [
+    {
+     "w": "now",
+     "t": 38.07
+    },
+    {
+     "w": "every",
+     "t": 38.25
+    },
+    {
+     "w": "service",
+     "t": 38.54
+    },
+    {
+     "w": "must",
+     "t": 38.96
+    },
+    {
+     "w": "survive",
+     "t": 39.19
+    },
+    {
+     "w": "losing",
+     "t": 39.6
+    },
+    {
+     "w": "one",
+     "t": 39.96
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "sc": 4,
+   "s": 41.381,
+   "e": 42.462,
+   "text": "Yes, it is scary.",
+   "words": [
+    {
+     "w": "yes",
+     "t": 41.38
+    },
+    {
+     "w": "it",
+     "t": 41.71
+    },
+    {
+     "w": "is",
+     "t": 41.81
+    },
+    {
+     "w": "scary",
+     "t": 41.92
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "sc": 4,
+   "s": 42.782,
+   "e": 45.188,
+   "text": "You need fallbacks, and good monitoring first.",
+   "words": [
+    {
+     "w": "you",
+     "t": 42.78
+    },
+    {
+     "w": "need",
+     "t": 42.94
+    },
+    {
+     "w": "fallbacks",
+     "t": 43.15
+    },
+    {
+     "w": "and",
+     "t": 43.78
+    },
+    {
+     "w": "good",
+     "t": 43.93
+    },
+    {
+     "w": "monitoring",
+     "t": 44.14
+    },
+    {
+     "w": "first",
+     "t": 44.66
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "sc": 4,
+   "s": 45.508,
+   "e": 47.432,
+   "text": "And it runs only in business hours.",
+   "words": [
+    {
+     "w": "and",
+     "t": 45.51
+    },
+    {
+     "w": "it",
+     "t": 45.68
+    },
+    {
+     "w": "runs",
+     "t": 45.8
+    },
+    {
+     "w": "only",
+     "t": 46.03
+    },
+    {
+     "w": "in",
+     "t": 46.27
+    },
+    {
+     "w": "business",
+     "t": 46.38
+    },
+    {
+     "w": "hours",
+     "t": 46.85
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "sc": 4,
+   "s": 47.752,
+   "e": 50.064,
+   "text": "So engineers are at their desks to respond.",
+   "words": [
+    {
+     "w": "so",
+     "t": 47.75
+    },
+    {
+     "w": "engineers",
+     "t": 47.87
+    },
+    {
+     "w": "are",
+     "t": 48.39
+    },
+    {
+     "w": "at",
+     "t": 48.56
+    },
+    {
+     "w": "their",
+     "t": 48.68
+    },
+    {
+     "w": "desks",
+     "t": 48.97
+    },
+    {
+     "w": "to",
+     "t": 49.25
+    },
+    {
+     "w": "respond",
+     "t": 49.37
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "sc": 5,
+   "s": 51.014,
+   "e": 53.477,
+   "text": "Netflix grew the idea into a Simian Army.",
+   "words": [
+    {
+     "w": "netflix",
+     "t": 51.01
+    },
+    {
+     "w": "grew",
+     "t": 51.46
+    },
+    {
+     "w": "the",
+     "t": 51.71
+    },
+    {
+     "w": "idea",
+     "t": 51.9
+    },
+    {
+     "w": "into",
+     "t": 52.15
+    },
+    {
+     "w": "a",
+     "t": 52.4
+    },
+    {
+     "w": "simian",
+     "t": 52.53
+    },
+    {
+     "w": "army",
+     "t": 52.91
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "sc": 5,
+   "s": 53.797,
+   "e": 55.799,
+   "text": "Today it is called chaos engineering.",
+   "words": [
+    {
+     "w": "today",
+     "t": 53.8
+    },
+    {
+     "w": "it",
+     "t": 54.08
+    },
+    {
+     "w": "is",
+     "t": 54.19
+    },
+    {
+     "w": "called",
+     "t": 54.3
+    },
+    {
+     "w": "chaos",
+     "t": 54.63
+    },
+    {
+     "w": "engineering",
+     "t": 54.91
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "sc": 5,
+   "s": 56.119,
+   "e": 59.056,
+   "text": "Many companies now run failure experiments on purpose.",
+   "words": [
+    {
+     "w": "many",
+     "t": 56.12
+    },
+    {
+     "w": "companies",
+     "t": 56.35
+    },
+    {
+     "w": "now",
+     "t": 56.87
+    },
+    {
+     "w": "run",
+     "t": 57.04
+    },
+    {
+     "w": "failure",
+     "t": 57.21
+    },
+    {
+     "w": "experiments",
+     "t": 57.62
+    },
+    {
+     "w": "on",
+     "t": 58.25
+    },
+    {
+     "w": "purpose",
+     "t": 58.37
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "sc": 6,
+   "s": 60.006,
+   "e": 61.489,
+   "text": "Failure will happen anyway.",
+   "words": [
+    {
+     "w": "failure",
+     "t": 60.01
+    },
+    {
+     "w": "will",
+     "t": 60.38
+    },
+    {
+     "w": "happen",
+     "t": 60.59
+    },
+    {
+     "w": "anyway",
+     "t": 60.91
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "sc": 6,
+   "s": 61.809,
+   "e": 63.532,
+   "text": "Better to choose the moment yourself.",
+   "words": [
+    {
+     "w": "better",
+     "t": 61.81
+    },
+    {
+     "w": "to",
+     "t": 62.1
+    },
+    {
+     "w": "choose",
+     "t": 62.19
+    },
+    {
+     "w": "the",
+     "t": 62.48
+    },
+    {
+     "w": "moment",
+     "t": 62.62
+    },
+    {
+     "w": "yourself",
+     "t": 62.91
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "sc": 6,
+   "s": 63.852,
+   "e": 64.991,
+   "text": "Break it on purpose.",
+   "words": [
+    {
+     "w": "break",
+     "t": 63.85
+    },
+    {
+     "w": "it",
+     "t": 64.12
+    },
+    {
+     "w": "on",
+     "t": 64.23
+    },
+    {
+     "w": "purpose",
+     "t": 64.34
+    }
+   ]
+  }
+ ],
+ "dur": 66.59
+}

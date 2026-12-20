@@ -1,0 +1,925 @@
+{
+ "tm": [
+  {
+   "i": 0,
+   "sc": 0,
+   "s": 0.4,
+   "e": 2.69,
+   "text": "Every letter you type is secretly a number.",
+   "words": [
+    {
+     "w": "every",
+     "t": 0.4
+    },
+    {
+     "w": "letter",
+     "t": 0.68
+    },
+    {
+     "w": "you",
+     "t": 1.01
+    },
+    {
+     "w": "type",
+     "t": 1.18
+    },
+    {
+     "w": "is",
+     "t": 1.41
+    },
+    {
+     "w": "secretly",
+     "t": 1.52
+    },
+    {
+     "w": "a",
+     "t": 1.96
+    },
+    {
+     "w": "number",
+     "t": 2.08
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "sc": 0,
+   "s": 3.01,
+   "e": 4.572,
+   "text": "English fit in just seven bits.",
+   "words": [
+    {
+     "w": "english",
+     "t": 3.01
+    },
+    {
+     "w": "fit",
+     "t": 3.37
+    },
+    {
+     "w": "in",
+     "t": 3.53
+    },
+    {
+     "w": "just",
+     "t": 3.63
+    },
+    {
+     "w": "seven",
+     "t": 3.84
+    },
+    {
+     "w": "bits",
+     "t": 4.1
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "sc": 0,
+   "s": 4.892,
+   "e": 6.499,
+   "text": "Then the whole world wanted to type.",
+   "words": [
+    {
+     "w": "then",
+     "t": 4.89
+    },
+    {
+     "w": "the",
+     "t": 5.08
+    },
+    {
+     "w": "whole",
+     "t": 5.22
+    },
+    {
+     "w": "world",
+     "t": 5.46
+    },
+    {
+     "w": "wanted",
+     "t": 5.7
+    },
+    {
+     "w": "to",
+     "t": 5.98
+    },
+    {
+     "w": "type",
+     "t": 6.07
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "sc": 1,
+   "s": 7.449,
+   "e": 9.895,
+   "text": "Every region invented its own code page.",
+   "words": [
+    {
+     "w": "every",
+     "t": 7.45
+    },
+    {
+     "w": "region",
+     "t": 7.77
+    },
+    {
+     "w": "invented",
+     "t": 8.16
+    },
+    {
+     "w": "its",
+     "t": 8.67
+    },
+    {
+     "w": "own",
+     "t": 8.87
+    },
+    {
+     "w": "code",
+     "t": 9.06
+    },
+    {
+     "w": "page",
+     "t": 9.32
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "sc": 1,
+   "s": 10.215,
+   "e": 11.781,
+   "text": "Same bytes, different letters.",
+   "words": [
+    {
+     "w": "same",
+     "t": 10.21
+    },
+    {
+     "w": "bytes",
+     "t": 10.4
+    },
+    {
+     "w": "different",
+     "t": 10.78
+    },
+    {
+     "w": "letters",
+     "t": 11.21
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "sc": 1,
+   "s": 12.101,
+   "e": 15.072,
+   "text": "Open the file on another machine, and you get garbage.",
+   "words": [
+    {
+     "w": "open",
+     "t": 12.1
+    },
+    {
+     "w": "the",
+     "t": 12.33
+    },
+    {
+     "w": "file",
+     "t": 12.51
+    },
+    {
+     "w": "on",
+     "t": 12.74
+    },
+    {
+     "w": "another",
+     "t": 12.86
+    },
+    {
+     "w": "machine",
+     "t": 13.27
+    },
+    {
+     "w": "and",
+     "t": 13.85
+    },
+    {
+     "w": "you",
+     "t": 14.02
+    },
+    {
+     "w": "get",
+     "t": 14.2
+    },
+    {
+     "w": "garbage",
+     "t": 14.37
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "sc": 2,
+   "s": 16.022,
+   "e": 18.92,
+   "text": "Unicode fixed it: one number for every character.",
+   "words": [
+    {
+     "w": "unicode",
+     "t": 16.02
+    },
+    {
+     "w": "fixed",
+     "t": 16.47
+    },
+    {
+     "w": "it",
+     "t": 16.79
+    },
+    {
+     "w": "one",
+     "t": 16.92
+    },
+    {
+     "w": "number",
+     "t": 17.12
+    },
+    {
+     "w": "for",
+     "t": 17.5
+    },
+    {
+     "w": "every",
+     "t": 17.7
+    },
+    {
+     "w": "character",
+     "t": 18.02
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "sc": 2,
+   "s": 19.24,
+   "e": 22.114,
+   "text": "But the first encodings used two bytes for everything.",
+   "words": [
+    {
+     "w": "but",
+     "t": 19.24
+    },
+    {
+     "w": "the",
+     "t": 19.41
+    },
+    {
+     "w": "first",
+     "t": 19.59
+    },
+    {
+     "w": "encodings",
+     "t": 19.87
+    },
+    {
+     "w": "used",
+     "t": 20.39
+    },
+    {
+     "w": "two",
+     "t": 20.62
+    },
+    {
+     "w": "bytes",
+     "t": 20.79
+    },
+    {
+     "w": "for",
+     "t": 21.08
+    },
+    {
+     "w": "everything",
+     "t": 21.25
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "sc": 2,
+   "s": 22.434,
+   "e": 24.203,
+   "text": "English text doubled in size.",
+   "words": [
+    {
+     "w": "english",
+     "t": 22.43
+    },
+    {
+     "w": "text",
+     "t": 22.86
+    },
+    {
+     "w": "doubled",
+     "t": 23.1
+    },
+    {
+     "w": "in",
+     "t": 23.53
+    },
+    {
+     "w": "size",
+     "t": 23.65
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "sc": 2,
+   "s": 24.523,
+   "e": 28.317,
+   "text": "And C strings broke, because letters now contained zero bytes.",
+   "words": [
+    {
+     "w": "and",
+     "t": 24.52
+    },
+    {
+     "w": "c",
+     "t": 24.71
+    },
+    {
+     "w": "strings",
+     "t": 24.84
+    },
+    {
+     "w": "broke",
+     "t": 25.28
+    },
+    {
+     "w": "because",
+     "t": 25.79
+    },
+    {
+     "w": "letters",
+     "t": 26.23
+    },
+    {
+     "w": "now",
+     "t": 26.67
+    },
+    {
+     "w": "contained",
+     "t": 26.86
+    },
+    {
+     "w": "zero",
+     "t": 27.43
+    },
+    {
+     "w": "bytes",
+     "t": 27.68
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "sc": 3,
+   "s": 29.267,
+   "e": 32.579,
+   "text": "September, nineteen ninety two. A diner in New Jersey.",
+   "words": [
+    {
+     "w": "september",
+     "t": 29.27
+    },
+    {
+     "w": "nineteen",
+     "t": 29.96
+    },
+    {
+     "w": "ninety",
+     "t": 30.43
+    },
+    {
+     "w": "two",
+     "t": 30.78
+    },
+    {
+     "w": "a",
+     "t": 31.24
+    },
+    {
+     "w": "diner",
+     "t": 31.36
+    },
+    {
+     "w": "in",
+     "t": 31.65
+    },
+    {
+     "w": "new",
+     "t": 31.77
+    },
+    {
+     "w": "jersey",
+     "t": 31.94
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "sc": 3,
+   "s": 32.899,
+   "e": 36.201,
+   "text": "Ken Thompson and Rob Pike sketch a plan on a placemat.",
+   "words": [
+    {
+     "w": "ken",
+     "t": 32.9
+    },
+    {
+     "w": "thompson",
+     "t": 33.1
+    },
+    {
+     "w": "and",
+     "t": 33.63
+    },
+    {
+     "w": "rob",
+     "t": 33.82
+    },
+    {
+     "w": "pike",
+     "t": 34.02
+    },
+    {
+     "w": "sketch",
+     "t": 34.29
+    },
+    {
+     "w": "a",
+     "t": 34.68
+    },
+    {
+     "w": "plan",
+     "t": 34.81
+    },
+    {
+     "w": "on",
+     "t": 35.08
+    },
+    {
+     "w": "a",
+     "t": 35.21
+    },
+    {
+     "w": "placemat",
+     "t": 35.34
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "sc": 3,
+   "s": 36.521,
+   "e": 39.442,
+   "text": "The letter A stays one byte. Old files just work.",
+   "words": [
+    {
+     "w": "the",
+     "t": 36.52
+    },
+    {
+     "w": "letter",
+     "t": 36.7
+    },
+    {
+     "w": "a",
+     "t": 37.06
+    },
+    {
+     "w": "stays",
+     "t": 37.18
+    },
+    {
+     "w": "one",
+     "t": 37.48
+    },
+    {
+     "w": "byte",
+     "t": 37.65
+    },
+    {
+     "w": "old",
+     "t": 38.19
+    },
+    {
+     "w": "files",
+     "t": 38.37
+    },
+    {
+     "w": "just",
+     "t": 38.67
+    },
+    {
+     "w": "work",
+     "t": 38.91
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "sc": 3,
+   "s": 39.762,
+   "e": 42.287,
+   "text": "Everything else takes two, three, or four bytes.",
+   "words": [
+    {
+     "w": "everything",
+     "t": 39.76
+    },
+    {
+     "w": "else",
+     "t": 40.28
+    },
+    {
+     "w": "takes",
+     "t": 40.48
+    },
+    {
+     "w": "two",
+     "t": 40.74
+    },
+    {
+     "w": "three",
+     "t": 41.05
+    },
+    {
+     "w": "or",
+     "t": 41.46
+    },
+    {
+     "w": "four",
+     "t": 41.57
+    },
+    {
+     "w": "bytes",
+     "t": 41.77
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "sc": 3,
+   "s": 42.607,
+   "e": 44.614,
+   "text": "The leading bits say how many bytes follow.",
+   "words": [
+    {
+     "w": "the",
+     "t": 42.61
+    },
+    {
+     "w": "leading",
+     "t": 42.76
+    },
+    {
+     "w": "bits",
+     "t": 43.11
+    },
+    {
+     "w": "say",
+     "t": 43.31
+    },
+    {
+     "w": "how",
+     "t": 43.46
+    },
+    {
+     "w": "many",
+     "t": 43.61
+    },
+    {
+     "w": "bytes",
+     "t": 43.81
+    },
+    {
+     "w": "follow",
+     "t": 44.06
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "sc": 3,
+   "s": 44.934,
+   "e": 47.19,
+   "text": "Lost in the middle? Resync from any byte.",
+   "words": [
+    {
+     "w": "lost",
+     "t": 44.93
+    },
+    {
+     "w": "in",
+     "t": 45.18
+    },
+    {
+     "w": "the",
+     "t": 45.3
+    },
+    {
+     "w": "middle",
+     "t": 45.48
+    },
+    {
+     "w": "resync",
+     "t": 45.85
+    },
+    {
+     "w": "from",
+     "t": 46.21
+    },
+    {
+     "w": "any",
+     "t": 46.46
+    },
+    {
+     "w": "byte",
+     "t": 46.64
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "sc": 4,
+   "s": 48.14,
+   "e": 48.937,
+   "text": "There's a catch.",
+   "words": [
+    {
+     "w": "there's",
+     "t": 48.14
+    },
+    {
+     "w": "a",
+     "t": 48.43
+    },
+    {
+     "w": "catch",
+     "t": 48.52
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "sc": 4,
+   "s": 49.257,
+   "e": 50.911,
+   "text": "Characters now have different widths.",
+   "words": [
+    {
+     "w": "characters",
+     "t": 49.26
+    },
+    {
+     "w": "now",
+     "t": 49.7
+    },
+    {
+     "w": "have",
+     "t": 49.84
+    },
+    {
+     "w": "different",
+     "t": 50.02
+    },
+    {
+     "w": "widths",
+     "t": 50.42
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "sc": 4,
+   "s": 51.231,
+   "e": 54.512,
+   "text": "So you can't jump to the Nth character with arithmetic.",
+   "words": [
+    {
+     "w": "so",
+     "t": 51.23
+    },
+    {
+     "w": "you",
+     "t": 51.36
+    },
+    {
+     "w": "can't",
+     "t": 51.56
+    },
+    {
+     "w": "jump",
+     "t": 51.89
+    },
+    {
+     "w": "to",
+     "t": 52.15
+    },
+    {
+     "w": "the",
+     "t": 52.28
+    },
+    {
+     "w": "nth",
+     "t": 52.48
+    },
+    {
+     "w": "character",
+     "t": 52.67
+    },
+    {
+     "w": "with",
+     "t": 53.27
+    },
+    {
+     "w": "arithmetic",
+     "t": 53.53
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "sc": 4,
+   "s": 54.832,
+   "e": 56.038,
+   "text": "You have to walk the bytes.",
+   "words": [
+    {
+     "w": "you",
+     "t": 54.83
+    },
+    {
+     "w": "have",
+     "t": 54.97
+    },
+    {
+     "w": "to",
+     "t": 55.16
+    },
+    {
+     "w": "walk",
+     "t": 55.25
+    },
+    {
+     "w": "the",
+     "t": 55.43
+    },
+    {
+     "w": "bytes",
+     "t": 55.57
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "sc": 5,
+   "s": 56.988,
+   "e": 59.991,
+   "text": "Today, the vast majority of web pages use it.",
+   "words": [
+    {
+     "w": "today",
+     "t": 56.99
+    },
+    {
+     "w": "the",
+     "t": 57.55
+    },
+    {
+     "w": "vast",
+     "t": 57.76
+    },
+    {
+     "w": "majority",
+     "t": 58.04
+    },
+    {
+     "w": "of",
+     "t": 58.59
+    },
+    {
+     "w": "web",
+     "t": 58.73
+    },
+    {
+     "w": "pages",
+     "t": 58.94
+    },
+    {
+     "w": "use",
+     "t": 59.29
+    },
+    {
+     "w": "it",
+     "t": 59.5
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "sc": 5,
+   "s": 60.311,
+   "e": 62.744,
+   "text": "The winning standard didn't replace the old one.",
+   "words": [
+    {
+     "w": "the",
+     "t": 60.31
+    },
+    {
+     "w": "winning",
+     "t": 60.47
+    },
+    {
+     "w": "standard",
+     "t": 60.85
+    },
+    {
+     "w": "didn't",
+     "t": 61.28
+    },
+    {
+     "w": "replace",
+     "t": 61.61
+    },
+    {
+     "w": "the",
+     "t": 61.99
+    },
+    {
+     "w": "old",
+     "t": 62.15
+    },
+    {
+     "w": "one",
+     "t": 62.31
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "sc": 5,
+   "s": 63.064,
+   "e": 63.907,
+   "text": "It contained it.",
+   "words": [
+    {
+     "w": "it",
+     "t": 63.06
+    },
+    {
+     "w": "contained",
+     "t": 63.16
+    },
+    {
+     "w": "it",
+     "t": 63.58
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "sc": 5,
+   "s": 64.227,
+   "e": 66.158,
+   "text": "Backwards compatible, by design.",
+   "words": [
+    {
+     "w": "backwards",
+     "t": 64.23
+    },
+    {
+     "w": "compatible",
+     "t": 64.72
+    },
+    {
+     "w": "by",
+     "t": 65.44
+    },
+    {
+     "w": "design",
+     "t": 65.55
+    }
+   ]
+  }
+ ],
+ "dur": 67.76
+}
