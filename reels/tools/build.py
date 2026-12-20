@@ -25,5 +25,7 @@ function drawFrame(c,t){{const i=sceneAt(t);CUR=i;const u=t-S0[i];c.save();SC[i]
 {r(Sh+'audio.js')}
 {r(D+'/schedule.js')}
 {r(Sh+'player.js')}
+{r(Sh+'mp4muxer.min.js')}
+{r(Sh+'export.js')}
 </script></body></html>'''
 open(D+'/index.html','w').write(html);print('built',D+'/index.html',len(html)//1024,'KB')
